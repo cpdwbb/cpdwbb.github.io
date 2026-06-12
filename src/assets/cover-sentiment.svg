@@ -1,0 +1,59 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="44" fill="#050B15"/>
+  <rect width="1200" height="900" rx="44" fill="url(#paint0_radial)"/>
+  <g filter="url(#filter0_f)">
+    <ellipse cx="604" cy="220" rx="304" ry="106" fill="#1F62FF" fill-opacity="0.42"/>
+  </g>
+  <path d="M220 202C336 243 466 200 582 242C716 291 840 212 972 238" stroke="url(#paint1_linear)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M220 244C336 285 466 242 582 284C716 333 840 254 972 280" stroke="#67E8F9" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <circle cx="368" cy="183" r="30" fill="#C5FF70"/>
+  <circle cx="582" cy="230" r="30" fill="#67E8F9"/>
+  <circle cx="844" cy="216" r="30" fill="#FF5FD2"/>
+  <path d="M354 183C358 176 363 173 368 173C373 173 378 176 382 183" stroke="#06101E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M568 236H596" stroke="#06101E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M832 226C838 216 849 212 856 212C862 212 870 214 876 224" stroke="#06101E" stroke-width="4" stroke-linecap="round"/>
+  <rect x="198" y="346" width="260" height="178" rx="24" fill="#09162C" stroke="#244C86" stroke-width="2"/>
+  <rect x="496" y="332" width="208" height="218" rx="26" fill="#0A1A35" stroke="#5DA8FF" stroke-width="3"/>
+  <rect x="742" y="346" width="260" height="178" rx="24" fill="#09162C" stroke="#244C86" stroke-width="2"/>
+  <rect x="164" y="586" width="230" height="158" rx="20" fill="#09152A" stroke="#233D73" stroke-width="2"/>
+  <rect x="438" y="596" width="324" height="148" rx="24" fill="#08172D" stroke="#A66CFF" stroke-width="2"/>
+  <rect x="806" y="586" width="230" height="158" rx="20" fill="#09152A" stroke="#233D73" stroke-width="2"/>
+  <path d="M240 480L282 432L326 446L370 402L414 430" stroke="#67E8F9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="242" y="380" width="106" height="12" rx="6" fill="#274A82"/>
+  <rect x="242" y="410" width="66" height="14" rx="7" fill="#67E8F9"/>
+  <rect x="542" y="384" width="114" height="14" rx="7" fill="#294A7F"/>
+  <rect x="542" y="418" width="42" height="96" rx="10" fill="#67E8F9"/>
+  <rect x="592" y="434" width="42" height="80" rx="10" fill="#5DA8FF"/>
+  <rect x="642" y="394" width="42" height="120" rx="10" fill="#FF5FD2"/>
+  <rect x="782" y="380" width="122" height="12" rx="6" fill="#274A82"/>
+  <g opacity="0.92">
+    <rect x="782" y="410" width="42" height="34" rx="8" fill="#274A82"/>
+    <rect x="832" y="410" width="42" height="34" rx="8" fill="#345D98"/>
+    <rect x="882" y="410" width="42" height="34" rx="8" fill="#4F66BE"/>
+    <rect x="932" y="410" width="42" height="34" rx="8" fill="#A66CFF"/>
+    <rect x="782" y="452" width="42" height="34" rx="8" fill="#315A92"/>
+    <rect x="832" y="452" width="42" height="34" rx="8" fill="#5071BF"/>
+    <rect x="882" y="452" width="42" height="34" rx="8" fill="#8B6BFF"/>
+    <rect x="932" y="452" width="42" height="34" rx="8" fill="#FF5FD2"/>
+  </g>
+  <path d="M510 674C558 644 594 654 630 632C666 610 708 610 732 620" stroke="#67E8F9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M846 708L886 668L926 690L996 626" stroke="#D7FF64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="600" cy="266" r="54" stroke="#7EF2FF" stroke-width="4"/>
+  <path d="M600 234C616 244 630 257 630 266C630 275 616 288 600 298C584 288 570 275 570 266C570 257 584 244 600 234Z" stroke="#D7FF64" stroke-width="3"/>
+  <defs>
+    <filter id="filter0_f" x="180" y="-6" width="848" height="452" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="60" result="effect1_foregroundBlur"/>
+    </filter>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 450) rotate(90) scale(450 696)">
+      <stop stop-color="#0D203F"/>
+      <stop offset="1" stop-color="#040911"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear" x1="220" y1="202" x2="972" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#5DA8FF"/>
+      <stop offset="1" stop-color="#FF5FD2"/>
+    </linearGradient>
+  </defs>
+</svg>

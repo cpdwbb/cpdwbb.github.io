@@ -1,0 +1,59 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="44" fill="#071116"/>
+  <rect width="1200" height="900" rx="44" fill="url(#paint0_radial)"/>
+  <g filter="url(#filter0_f)">
+    <ellipse cx="600" cy="710" rx="252" ry="82" fill="#67E8F9" fill-opacity="0.3"/>
+  </g>
+  <circle cx="600" cy="450" r="196" stroke="#4FF1FF" stroke-width="4"/>
+  <circle cx="600" cy="450" r="260" stroke="#C7A86A" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="M600 162V738" stroke="#67E8F9" stroke-opacity="0.6" stroke-width="2"/>
+  <path d="M312 450H888" stroke="#67E8F9" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="600" cy="450" r="86" fill="url(#paint1_radial)" stroke="#D6E7C4" stroke-width="3"/>
+  <path d="M600 364C654 364 698 402 714 454C694 502 650 536 600 536C546 536 502 502 486 454C506 402 550 364 600 364Z" stroke="#E8F6FF" stroke-width="3"/>
+  <rect x="496" y="336" width="40" height="14" rx="4" fill="#D7FF64"/>
+  <rect x="544" y="336" width="40" height="14" rx="4" fill="#D7FF64"/>
+  <rect x="616" y="336" width="40" height="14" rx="4" fill="#D7FF64"/>
+  <rect x="664" y="336" width="40" height="14" rx="4" fill="#D7FF64"/>
+  <rect x="494" y="556" width="42" height="14" rx="4" fill="#67E8F9"/>
+  <rect x="546" y="556" width="42" height="14" rx="4" fill="#67E8F9"/>
+  <rect x="614" y="556" width="42" height="14" rx="4" fill="#67E8F9"/>
+  <rect x="666" y="556" width="42" height="14" rx="4" fill="#67E8F9"/>
+  <rect x="366" y="416" width="44" height="14" rx="4" fill="#B8FF72"/>
+  <rect x="366" y="438" width="44" height="14" rx="4" fill="#B8FF72"/>
+  <rect x="366" y="470" width="44" height="14" rx="4" fill="#B8FF72"/>
+  <rect x="790" y="416" width="44" height="14" rx="4" fill="#B8FF72"/>
+  <rect x="790" y="438" width="44" height="14" rx="4" fill="#B8FF72"/>
+  <rect x="790" y="470" width="44" height="14" rx="4" fill="#B8FF72"/>
+  <path d="M420 234L492 194L470 272" stroke="#C7A86A" stroke-width="2"/>
+  <path d="M780 234L708 194L730 272" stroke="#C7A86A" stroke-width="2"/>
+  <path d="M420 666L492 706L470 628" stroke="#C7A86A" stroke-width="2"/>
+  <path d="M780 666L708 706L730 628" stroke="#C7A86A" stroke-width="2"/>
+  <rect x="170" y="232" width="164" height="196" rx="18" fill="#0B1620" stroke="#C7A86A" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M200 372C224 336 245 330 268 300C288 328 306 338 334 372V398H200V372Z" fill="#314B45"/>
+  <rect x="866" y="232" width="164" height="196" rx="18" fill="#0B1620" stroke="#C7A86A" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M896 392C938 348 956 320 1000 278V398H896V392Z" stroke="#67E8F9" stroke-width="4" stroke-linecap="round"/>
+  <rect x="188" y="534" width="176" height="154" rx="18" fill="#0B1620" stroke="#C7A86A" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="276" cy="612" r="46" stroke="#C7A86A" stroke-width="2"/>
+  <path d="M244 632L266 604L286 624L316 582" stroke="#D7FF64" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="836" y="534" width="176" height="154" rx="18" fill="#0B1620" stroke="#C7A86A" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="870" y="632" width="28" height="24" rx="6" fill="#67E8F9"/>
+  <rect x="908" y="602" width="28" height="54" rx="6" fill="#5DA8FF"/>
+  <rect x="946" y="574" width="28" height="82" rx="6" fill="#FF5FD2"/>
+  <circle cx="600" cy="740" r="46" stroke="#67E8F9" stroke-width="3"/>
+  <circle cx="600" cy="740" r="16" fill="#D7FF64"/>
+  <defs>
+    <filter id="filter0_f" x="248" y="528" width="704" height="364" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur"/>
+    </filter>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 450) rotate(90) scale(450 688)">
+      <stop stop-color="#0F2028"/>
+      <stop offset="1" stop-color="#061014"/>
+    </radialGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 450) rotate(90) scale(86)">
+      <stop stop-color="#FAF6E5"/>
+      <stop offset="1" stop-color="#9AB8A6"/>
+    </radialGradient>
+  </defs>
+</svg>

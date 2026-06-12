@@ -1,0 +1,272 @@
+{
+  "profile": {
+    "name": "Chengyu Bi",
+    "summary": "I am Chengyu Bi, currently pursuing a master's degree in Business Management at East China Normal University. I want to show you that I can combine business understanding, AI tools, and data analysis to turn ambiguous problems into practical and testable solutions.",
+    "tags": ["M.S. in Business Management", "AI Product Thinking", "Data-Driven Decisions", "Marketing Research"],
+    "location": "Shanghai, China"
+  },
+  "highlights": {
+    "metrics": [
+      { "value": 30, "suffix": "%", "label": "Completion rate lift for question-type courses" },
+      { "value": 20, "suffix": "%", "label": "YoY increase in vocabulary mini-app usage" },
+      { "value": 700, "suffix": "+", "label": "Valid survey responses collected" },
+      { "value": 78, "suffix": "%", "label": "Financial plan adoption rate" }
+    ],
+    "skills": [
+      "Business Research",
+      "AI Product Thinking",
+      "Prompt Workflow",
+      "Market Insight",
+      "Excel / SPSS / Stata",
+      "Python / Pandas",
+      "Text Mining",
+      "Sentiment Analysis",
+      "User Research",
+      "Growth Strategy"
+    ]
+  },
+  "education": {
+    "summaryStats": [
+      { "value": "2", "label": "Degree Stages", "note": "Engineering + management path" },
+      { "value": "18", "suffix": "+", "label": "Core Courses", "note": "Business, data, and technical methods" },
+      { "value": "3", "label": "Research Themes", "note": "Talent, sentiment, and marketing" },
+      { "value": "4", "label": "Analysis Tools", "note": "Excel / SPSS / Stata / Python" }
+    ],
+    "timeline": [
+      {
+        "date": "Sep 2025 - Jun 2027",
+        "title": "East China Normal University · M.S. in Business Management",
+        "meta": "Shanghai · Graduate Program",
+        "body": "Coursework includes financial management, marketing, securities investment analysis, data modeling, data mining, and machine learning. My research focuses on AI applications in management and the predictive value of enterprise sentiment data extracted with large language models.",
+        "highlights": [
+          "Built an interdisciplinary research direction at the intersection of AI and management",
+          "Strengthened skills in survey design, text analysis, and policy-oriented research",
+          "Turned business questions into measurable and testable analytical problems"
+        ],
+        "tags": ["Management Research", "Machine Learning", "Policy Analysis", "Talent Systems"]
+      },
+      {
+        "date": "Sep 2018 - Jun 2022",
+        "title": "Northeast Petroleum University · B.S. in Optoelectronic Information Science and Engineering",
+        "meta": "Heilongjiang · Undergraduate Program",
+        "body": "Built a strong analytical foundation through engineering training, which later supported my transition into management and AI-driven applications.",
+        "highlights": [
+          "Developed the fundamentals of logic, modeling, and experimentation",
+          "Built adaptability through a cross-disciplinary learning path",
+          "Formed a hybrid perspective that combines technical understanding with business translation"
+        ],
+        "tags": ["Engineering Foundation", "Analytical Thinking", "Cross-Disciplinary Growth"]
+      }
+    ],
+    "insights": [
+      {
+        "eyebrow": "Foundation",
+        "title": "Academic Foundation",
+        "body": "Currently pursuing a master's degree in Business Management at East China Normal University, with structured exposure to finance, marketing, modeling, data mining, and machine learning.",
+        "chips": ["Business Strategy", "Research Thinking", "Quant Analysis"]
+      },
+      {
+        "eyebrow": "AI Layer",
+        "title": "AI Capability",
+        "body": "Comfortable using Gemini, Codex, and ChatGPT for competitive research, text cleaning, sentiment analysis, literature synthesis, and report drafting, alongside Python, Pandas, Excel, SPSS, and Stata.",
+        "chips": ["Prompt Workflow", "Text Mining", "Insight Synthesis"]
+      },
+      {
+        "eyebrow": "Perspective",
+        "title": "Business Perspective",
+        "body": "From banking to AI product internships, I work between user needs and business metrics, translating ambiguous problems into testable and implementable solutions.",
+        "chips": ["User Thinking", "Metric Sense", "Execution"]
+      }
+    ],
+    "courseClusters": [
+      {
+        "eyebrow": "Course Cluster",
+        "title": "Management and Strategy",
+        "body": "Built a business lens around organizations, markets, and growth systems.",
+        "chips": ["Financial Management", "Marketing", "Strategy Analysis", "Organizational Behavior"]
+      },
+      {
+        "eyebrow": "Course Cluster",
+        "title": "Data and Research Methods",
+        "body": "Strengthened the path from question definition to model validation.",
+        "chips": ["Data Modeling", "Data Mining", "Statistical Analysis", "Research Design"]
+      },
+      {
+        "eyebrow": "Course Cluster",
+        "title": "AI and Technical Understanding",
+        "body": "Built enough technical fluency to support AI product and research applications.",
+        "chips": ["Machine Learning", "Python", "Text Analysis", "Automation"]
+      }
+    ],
+    "capabilities": [
+      { "label": "Business Analysis", "level": 88, "note": "Strong across research and business contexts" },
+      { "label": "Management Research", "level": 84, "note": "Survey, cleaning, profiling, and reporting" },
+      { "label": "AI Tool Application", "level": 86, "note": "Frequently used for text and productivity workflows" },
+      { "label": "Programming and Data Work", "level": 73, "note": "Enough for lightweight analysis and prototyping" }
+    ]
+  },
+  "experience": {
+    "summaryStats": [
+      { "value": "4", "label": "Primary Roles", "note": "Product, operations, HR, and banking" },
+      { "value": "900", "suffix": "+", "label": "Users or Samples Reached", "note": "Surveys, clients, and candidates combined" },
+      { "value": "30", "suffix": "%", "label": "Peak Lift", "note": "Best single measurable improvement" },
+      { "value": "3", "label": "Industry Contexts", "note": "Edtech, finance, and research organizations" }
+    ],
+    "capabilities": [
+      { "label": "User Research and Interviews", "level": 87, "note": "Survey logic, feedback synthesis, demand extraction" },
+      { "label": "Data Analysis and Diagnosis", "level": 82, "note": "Behavior metrics, text analysis, persona work" },
+      { "label": "Cross-Functional Collaboration", "level": 84, "note": "Worked with algorithms, business, and frontline teams" },
+      { "label": "Project Execution", "level": 89, "note": "Strong follow-through from idea to delivery" }
+    ],
+    "internships": [
+      {
+        "date": "May 2025 - Sep 2025",
+        "title": "Koolearn · AI Product Manager Intern",
+        "meta": "EdTech / AI Product",
+        "body": "Worked with the algorithm team to build a question classification model, reshape the course system, and design a personalized review path based on weak points and learning preference signals.",
+        "highlights": [
+          "Used click-through, completion, and error-rate data to identify user pain points",
+          "Defined product responses to weak matching and generalized vocabulary lists",
+          "Helped move AI-driven course restructuring into the product iteration cycle"
+        ],
+        "tags": ["AI Product", "Learning Analytics", "Content Strategy"]
+      },
+      {
+        "date": "Mar 2025 - May 2025",
+        "title": "Fenbi Education · Operations Intern",
+        "meta": "EdTech / Growth Operations",
+        "body": "Designed and distributed surveys from scratch, then used ChatGPT for open-text cleaning, word-frequency analysis, and sentiment analysis to improve feedback processing efficiency.",
+        "highlights": [
+          "Built survey logic and distribution flows, collecting 700+ valid responses",
+          "Synthesized anxiety and value-sensitivity as major user pain points",
+          "Produced data-backed reports to support acquisition and conversion strategy"
+        ],
+        "tags": ["Survey Design", "Sentiment Analysis", "Growth Ops"]
+      },
+      {
+        "date": "Sep 2021 - Mar 2022",
+        "title": "Huzhou Institute of Zhejiang University · HR Intern",
+        "meta": "Research Institute / HR",
+        "body": "Supported recruitment, training operations, employee archive digitization, and attendance data validation with a strong process-execution mindset.",
+        "highlights": [
+          "Supported recruitment coordination for 9 roles",
+          "Helped prepare and execute 7 internal training sessions",
+          "Digitized and reorganized 200+ employee records"
+        ],
+        "tags": ["Recruiting", "Training Ops", "Process Control"]
+      }
+    ],
+    "work": [
+      {
+        "date": "Sep 2022 - Jun 2024",
+        "title": "Harbin Bank · Client Manager",
+        "meta": "Finance / Client Growth",
+        "body": "Contributed to financial product matching rules, supported smart wealth-management rollout, and translated frontline customer feedback into product suggestions and business improvements.",
+        "highlights": [
+          "Supported product-fit logic based on risk profile and liquidity needs",
+          "Participated in smart wealth-management adoption and verification",
+          "Collected 200+ customer feedback points and translated them into optimization ideas"
+        ],
+        "tags": ["Client Insight", "Financial Product", "Conversion"]
+      }
+    ]
+  },
+  "projects": {
+    "summaryStats": [
+      { "value": "3", "label": "Long-Run Projects", "note": "Research and product-oriented tracks" },
+      { "value": "6", "suffix": "+", "label": "Key Analysis Modules", "note": "Profiling, rules, prediction, recommendations" },
+      { "value": "3", "label": "Crossing Themes", "note": "Management, AI, and marketing" },
+      { "value": "1", "label": "Core Working Style", "note": "From framing to prototype expression" }
+    ],
+    "themes": [
+      {
+        "eyebrow": "Theme 01",
+        "title": "AI-Driven Management Research",
+        "body": "Transform traditional materials such as surveys, reviews, and enterprise feedback into more structured and reusable research assets.",
+        "chips": ["Sentiment Analysis", "Organizational Research", "Research Automation"]
+      },
+      {
+        "eyebrow": "Theme 02",
+        "title": "Decision Tools in Cultural Context",
+        "body": "Explore how AI can become more understandable and differentiated when expressed in local strategic and cultural language.",
+        "chips": ["Oriental Marketing", "Rule Modeling", "Strategic Output"]
+      },
+      {
+        "eyebrow": "Theme 03",
+        "title": "From Research to Product Expression",
+        "body": "Go beyond analysis by translating research logic into product structure, interface language, and interaction flow.",
+        "chips": ["Concept Design", "Workflow", "Decision Experience"]
+      }
+    ],
+    "items": [
+      {
+        "date": "Jun 2026 - Present",
+        "type": "AI + Career Services",
+        "title": "Job Agent AI Career Workspace",
+        "body": "Designed an AI workspace that connects the most fragmented parts of job hunting into one reusable flow: job discovery, resume refinement, matching analysis, and interview preparation. The value lies less in isolated features and more in rebuilding the full job-seeking workflow.",
+        "role": "Product Strategy / Experience Design / AI Workflow Design",
+        "challenge": "In campus recruiting, the main problem is not lack of opportunities but fragmented job information, resumes that fail to reflect target roles, disconnected actions across the application journey, and a lack of structured feedback for students.",
+        "approach": [
+          "Designed a homepage overview and four core modules around the real student job-search process",
+          "Connected job browsing, multi-version resume management, JD matching, ATS keyword checks, and interview material generation into one workflow",
+          "Prioritized Chinese-language hiring context, stable structured outputs, and actionable AI feedback over flashy generation"
+        ],
+        "outcome": [
+          "Formed a complete AI career-workspace concept with strong demo and expansion potential",
+          "Clarified a six-stage iteration path from V1 to the current version",
+          "Created a foundation that could extend into university career services, coaching, and training programs"
+        ],
+        "stats": ["Job aggregation", "Resume versions", "Matching analysis", "Interview prep"],
+        "media": {
+          "type": "video",
+          "posterKey": "jobAgentCover",
+          "srcKey": "jobAgentVideo",
+          "alt": "Job Agent AI Career Workspace demo"
+        }
+      },
+      {
+        "date": "Feb 2026 - Present",
+        "type": "Talent Development Research",
+        "title": "Research on Improving Shanghai's Cultivation Mechanism for Top Innovative and Urgently Needed Industrial Talent",
+        "body": "Participated in questionnaire design, data cleaning, and multidimensional analysis to build enterprise and talent-side personas, identify supply-demand mismatch, and support policy recommendations.",
+        "role": "Research Assistant / Data Analyst",
+        "challenge": "How can enterprise demand, talent supply, and regional policy be analyzed within one coherent framework instead of remaining descriptive?",
+        "approach": [
+          "Designed survey structures to unify data standards across enterprise and talent perspectives",
+          "Cleaned, segmented, and profiled samples to identify mismatch patterns",
+          "Delivered standardized analysis reports to support policy recommendations"
+        ],
+        "outcome": [
+          "Research output became part of the project's core deliverables",
+          "Several policy optimization suggestions were adopted by the research group"
+        ],
+        "stats": ["Dual-side personas", "Mismatch analysis", "Policy recommendation support"]
+      },
+      {
+        "date": "Mar 2026 - Present",
+        "type": "AI + Oriental Marketing",
+        "title": "Applying AI and I Ching Logic to Oriental Marketing",
+        "body": "Participated in structuring traditional divination logic, combining market inputs with AI reasoning workflows to explore a culturally adapted marketing decision tool.",
+        "role": "Product Design / Logic Modeling",
+        "challenge": "How can highly experiential and culturally embedded decision logic be translated into a product structure that systems can process and users can interact with?",
+        "approach": [
+          "Decomposed variable relationships and judgment paths in I Ching interpretation",
+          "Designed the input, parsing, and strategy-output flow",
+          "Blended cultural semantics with data visualization into a product concept"
+        ],
+        "outcome": [
+          "Built the first concept version of an oriental marketing decision platform",
+          "Covered scenarios such as trend forecasting and campaign-fit guidance"
+        ],
+        "stats": ["Rule digitization", "AI decision support", "Cultural adaptation"]
+      }
+    ]
+  },
+  "contact": {
+    "phoneLabel": "+86 156 3622 3019",
+    "phoneHref": "tel:15636223019",
+    "emailLabel": "946935834@qq.com",
+    "emailHref": "mailto:946935834@qq.com",
+    "location": "Putuo District, Shanghai"
+  }
+}
